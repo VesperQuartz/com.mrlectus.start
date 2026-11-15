@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { authMiddleware } from "@/middleware/auth";
 import { useQuery } from "@tanstack/react-query";
 import { orpc } from "@/lib/orpc/client";
 
@@ -20,6 +19,6 @@ export const Route = createFileRoute("/(dashboard)/")({
     await context.queryClient.query(orpc.listTodos.queryOptions());
   },
   server: {
-    middleware: [authMiddleware],
+    middleware: [],
   },
 });

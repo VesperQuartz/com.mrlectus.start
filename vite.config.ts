@@ -1,4 +1,4 @@
-import tsdownConfig from "./tsdown.config.js";
+import tsdownConfig from "./tsdown.config.ts";
 
 import babel from "@rolldown/plugin-babel";
 import tailwindcss from "@tailwindcss/vite";
@@ -25,7 +25,7 @@ const config = defineConfig(({ mode }) => {
     },
     pack: tsdownConfig,
     server: {
-      allowedHosts: ["*.local", "strong-carefully-fly.ngrok-free.app"],
+      allowedHosts: ["*.local", "*.ngrok-free.app"],
       proxy: {},
     },
     ssr: {
